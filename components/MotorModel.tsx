@@ -11,6 +11,9 @@ export default function MotorModel(props: GroupProps) {
   const group = useRef<THREE.Group>(null);
   const { scene } = useGLTF("/assets/landing_page_motor.glb");
 
+  // Create a separate object hierarchy for each rendered instance.
+  const instance = useMemo(() => scene.clone(true), [scene]);
+
   // Simple rotation animation
   useFrame((state) => {
     if (group.current) {
@@ -18,22 +21,9 @@ export default function MotorModel(props: GroupProps) {
     }
   });
 
-  // Apply material tweaks only once
-  useMemo(() => {
-    scene.traverse((obj: any) => {
-      if (obj.isMesh && obj.material) {
-        if ("metalness" in obj.material) obj.material.metalness = 1;
-        if ("roughness" in obj.material) obj.material.roughness = 0.2;
-        if ("envMapIntensity" in obj.material) obj.material.envMapIntensity = 1.2;
-        obj.castShadow = true;
-        obj.receiveShadow = true;
-      }
-    });
-  }, [scene]);
-
   return (
     <group ref={group} {...props}>
-      <primitive object={scene} />
+      <primitive object={instance} />
     </group>
   );
 }

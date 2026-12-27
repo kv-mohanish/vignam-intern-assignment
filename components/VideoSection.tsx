@@ -27,10 +27,10 @@ const VideoSection: React.FC = () => (
     </div>
     <div className="mx-auto max-w-7xl px-4 md:px-6 pb-12">
       <div className="relative rounded-2xl overflow-hidden border border-black/5 shadow-sm">
-        <button className="absolute left-3 top-3 z-10 text-xs bg-white/90 border border-black/10 rounded-md px-2 py-1">🔊 SOUND ON</button>
         <a
           href="https://www.youtube.com/watch?v=E1czmX6bjFA&t=10s"
           target="_blank"
+          rel="noopener noreferrer"
           className="absolute right-3 top-3 z-10 text-xs bg-white/90 border border-black/10 rounded-md px-2.5 py-1.5 hover:bg-white"
         >
           CHECK ON YOUTUBE ↗
@@ -38,16 +38,15 @@ const VideoSection: React.FC = () => (
         <div className="aspect-video w-full">
           <iframe
             className="w-full h-full"
-            src="https://www.youtube.com/embed/E1czmX6bjFA?start=10&rel=0&modestbranding=1"
+            src="https://www.youtube-nocookie.com/embed/E1czmX6bjFA?start=10&rel=0&modestbranding=1"
             title="Vignam Text to Simulations"
+            loading="lazy"
             frameBorder={0}
             allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowFullScreen
           />
         </div>
-        <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
-          <div className="h-16 w-16 rounded-full bg-white/80 backdrop-blur border border-black/10 flex items-center justify-center">▶</div>
-        </div>
+
       </div>
     </div>
   </section>

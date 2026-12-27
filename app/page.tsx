@@ -7,6 +7,7 @@ import Hero from "@/components/Hero";
 import VideoSection from "@/components/VideoSection";
 import Services from "@/components/Services";
 import PopularDetails from "@/components/PopularDetails";
+import UploadPreview from "@/components/UploadPreview";
 import Footer from "@/components/Footer";
 
 const Page: React.FC = () => {
@@ -17,6 +18,7 @@ const Page: React.FC = () => {
       <VideoSection />
       <Services />
       <PopularDetails />
+      <UploadPreview />
       <Footer />
     </main>
   );

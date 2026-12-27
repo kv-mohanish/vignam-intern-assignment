@@ -26,10 +26,10 @@ const Services: React.FC = () => (
       <aside className="self-start">
         <div className="rounded-2xl border border-black/5 shadow-sm p-5 bg-neutral-50">
           <div className="flex items-center gap-3 mb-3">
-            <img src="https://i.pravatar.cc/64?img=12" alt="avatar" className="h-10 w-10 rounded-full" />
+            <span className="h-10 w-10 rounded-full grid place-items-center bg-blue-100 text-blue-700" aria-hidden="true">✳</span>
             <div>
-              <div className="font-medium">Ayrton Senna</div>
-              <div className="text-xs text-neutral-500">CEO & Senior Partner at Forge</div>
+              <div className="font-medium">Forge concept</div>
+              <div className="text-xs text-neutral-500">Illustrative brand for this assignment</div>
             </div>
           </div>
           <p className="text-sm text-neutral-700 leading-6">
