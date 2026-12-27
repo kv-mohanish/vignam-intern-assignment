@@ -25,13 +25,13 @@ const PopularDetails: React.FC = () => (
       </div>
       <div className="grid md:grid-cols-3 gap-4 md:gap-6">
         <Card title="Spherical Joint" meta={["Material: Steel, Stainless Steel", "Load Capacity: Up to 10,000 N", "Thread: M8 to M30", "Bearing Type: Ball or Plain"]}>
-          <img src="https://picsum.photos/seed/joint/600/400" alt="Spherical Joint" className="w-full h-full object-contain" />
+          <div role="img" aria-label="Spherical Joint illustration" className="grid min-h-32 w-full place-items-center text-7xl text-neutral-500">◉</div>
         </Card>
         <Card title="Mounting Plate" meta={["Material: Steel, Aluminium", "Hole Diameter: 6 mm to 12 mm", "Vibration Damping: Rubber Inserts", "Mounting Style: Horizontal, Vertical"]}>
-          <img src="https://picsum.photos/seed/plate/600/400" alt="Mounting Plate" className="w-full h-full object-contain" />
+          <div role="img" aria-label="Mounting Plate illustration" className="grid min-h-32 w-full place-items-center text-7xl text-neutral-500">▣</div>
         </Card>
         <Card title="Multi‑Pin Enclosure" meta={["Material: Plastic, Metal", "Pin Count: 2 to 50+ Pins", "Waterproof Rating: IP65/IP67", "Locking: Screw or Clip"]}>
-          <img src="https://picsum.photos/seed/enclosure/600/400" alt="Enclosure" className="w-full h-full object-contain" />
+          <div role="img" aria-label="Enclosure illustration" className="grid min-h-32 w-full place-items-center text-7xl text-neutral-500">▤</div>
         </Card>
       </div>
     </div>

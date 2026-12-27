@@ -8,8 +8,8 @@ const COPY = {
   location: "Canada, Montreal",
   nav: [
     { label: "Manufacture", href: "#manufacture" },
-    { label: "Tool library", href: "#tools" },
-    { label: "Get in touch", href: "#contact" },
+    { label: "Services", href: "#learn" },
+    { label: "Try CAD preview", href: "#upload" },
   ],
 };
 
@@ -24,18 +24,14 @@ const Navbar: React.FC = () => (
         <span>📍</span>
         {COPY.location}
       </div>
-      <nav className="hidden md:flex items-center gap-6">
+      <nav className="flex items-center gap-3 md:gap-6 text-xs md:text-sm">
         {COPY.nav.map((n) => (
           <a key={n.label} href={n.href} className="text-neutral-700 hover:text-black">
             {n.label}
           </a>
         ))}
       </nav>
-      <div className="ml-4 flex items-center gap-2 text-neutral-500">
-        <a href="#" className="hover:text-black">Eng</a>
-        <span>/</span>
-        <a href="#" className="hover:text-black">Fra</a>
-      </div>
+
     </div>
   </header>
 );

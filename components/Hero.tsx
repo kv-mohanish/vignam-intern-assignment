@@ -1,9 +1,9 @@
 // File: components/Hero.tsx
 "use client";
 
-import React, { Suspense, useMemo } from "react";
-import { Canvas, useFrame } from "@react-three/fiber";
-import { Environment, Float, Html, OrbitControls, useGLTF } from "@react-three/drei";
+import React, { Suspense } from "react";
+import { Canvas } from "@react-three/fiber";
+import { Environment, Float, Html, OrbitControls } from "@react-three/drei";
 import MotorModel from "./MotorModel";
 
 
@@ -40,7 +40,7 @@ const Hero: React.FC = () => (
       </div>
       <div className="mt-8 md:mt-10 rounded-3xl border border-black/5 shadow-sm overflow-hidden bg-white">
         <div className="relative h-[50vh] md:h-[56vh] lg:h-[64vh]">
-          <Canvas dpr={[1, 2]} camera={{ position: [0.6, 0.8, 2.2], fov: 45 }}>
+          <Canvas fallback={<div className="grid h-full place-items-center p-6 text-center text-neutral-600">3D preview requires WebGL. You can still browse the manufacturing concept below.</div>} dpr={[1, 2]} camera={{ position: [0.6, 0.8, 2.2], fov: 45 }}>
             <ambientLight intensity={0.6} />
             <directionalLight position={[3, 4, 2]} intensity={1} castShadow />
             <Suspense fallback={<CanvasLoader />}> 
